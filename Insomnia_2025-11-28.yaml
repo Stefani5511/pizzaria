@@ -1,0 +1,315 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1756466412337
+  modified: 1756466412337
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_ae35d036d77145569b3d51171d5384a7
+      created: 1756466494201
+      modified: 1756492090106
+      sortKey: -1756466494201
+      description: ""
+    children:
+      - name: Usuarios
+        meta:
+          id: fld_fa92aad2b4014f80ac02bef6a02f3c0e
+          created: 1756466543858
+          modified: 1756492084108
+          sortKey: -1756466543858
+          description: ""
+      - name: Livros
+        meta:
+          id: fld_b89e5558e24942c4a21a378b24c4c362
+          created: 1756477099503
+          modified: 1756492078876
+          sortKey: -1756477099503
+          description: ""
+  - name: Locadora
+    meta:
+      id: fld_9a38fba1ab724ae7983b3809242742da
+      created: 1758893364296
+      modified: 1758893364296
+      sortKey: -1758893364296
+      description: ""
+  - name: Bibliotech
+    meta:
+      id: fld_14111d428cbe4a61bcab8804d5353411
+      created: 1759863455034
+      modified: 1759865834899
+      sortKey: -1759863455034
+      description: ""
+  - name: Teste
+    meta:
+      id: fld_03fa667f3ea742b0a7707b8412df50ab
+      created: 1760703444278
+      modified: 1760703444278
+      sortKey: -1760703444278
+      description: ""
+  - name: Vida+
+    meta:
+      id: fld_828c9211f6b44304bff9f1221ffdcbd5
+      created: 1761913292345
+      modified: 1761913292345
+      sortKey: -1761913292345
+      description: ""
+  - name: Pizzaria
+    meta:
+      id: fld_5392c3e304054ecf9684bc0b8e446ab8
+      created: 1763125297472
+      modified: 1763125297472
+      sortKey: -1763125297472
+      description: ""
+    children:
+      - url: http://localhost:3000/sabores
+        name: Listar Sabores
+        meta:
+          id: req_2b994283565e45028084a7afa853a1c8
+          created: 1763125303724
+          modified: 1764339825581
+          isPrivate: false
+          description: ""
+          sortKey: -1763128113225
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/sabores
+        name: Cadastrar Sabor
+        meta:
+          id: req_9be52ceb73014c2e955be86e29a02a76
+          created: 1763127820120
+          modified: 1764339843175
+          isPrivate: false
+          description: ""
+          sortKey: -1763128092908
+        method: POST
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.0.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/sabores
+        name: Atualizar Sabor
+        meta:
+          id: req_2aa0ba7e58824d439ec5d60097643bbe
+          created: 1763127839654
+          modified: 1764339858639
+          isPrivate: false
+          description: ""
+          sortKey: -1763127948818.625
+        method: PUT
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.0.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/sabores
+        name: Excluir Sabor
+        meta:
+          id: req_b85bd8ae80df4e1b9b4e35d1e957e12a
+          created: 1763127862491
+          modified: 1764339868748
+          isPrivate: false
+          description: ""
+          sortKey: -1763127845363.25
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.0.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/clientes
+        name: Cadastrar Cliente
+        meta:
+          id: req_0c5af8bbbd00489a8545582ff6ee4175
+          created: 1763128052274
+          modified: 1764339836657
+          isPrivate: false
+          description: ""
+          sortKey: -1763128097987.25
+        method: POST
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.0.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/login
+        name: Login
+        meta:
+          id: req_2cc56c2ecc66420ab0ec36d1893b5fe0
+          created: 1763128133542
+          modified: 1763139822843
+          isPrivate: false
+          description: ""
+          sortKey: -1763128133542
+        method: POST
+        body:
+          mimeType: application/json
+          text: |
+            {
+            	"user":
+            	"psw":
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.0.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/clientes
+        name: Excluir Cliente
+        meta:
+          id: req_cbba981bf6d34768a09d65947b50232f
+          created: 1764078411094
+          modified: 1764339863147
+          isPrivate: false
+          description: ""
+          sortKey: -1763127871227.0938
+        method: DELETE
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.0.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/clientes
+        name: Atualizar Cliente
+        meta:
+          id: req_f581488faef74aed94d3e78a3492e26d
+          created: 1764078431595
+          modified: 1764339849777
+          isPrivate: false
+          description: ""
+          sortKey: -1763128000546.3125
+        method: PUT
+        body:
+          mimeType: application/json
+          text: ""
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.0.0
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: http://localhost:3000/clientes
+        name: Listar Clientes
+        meta:
+          id: req_74e96f25c7884e1baf48113fc4f0cc83
+          created: 1764078517924
+          modified: 1764339820113
+          isPrivate: false
+          description: ""
+          sortKey: -1763128123383.5
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/11.6.2
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: Equipamentos
+    meta:
+      id: fld_a84fd2de376c48cc847b6e657a3f1419
+      created: 1764335816538
+      modified: 1764335828797
+      sortKey: -1764335816538
+      description: ""
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466420038
+    modified: 1756466420038
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1756466419878
+    modified: 1756466419878
+    isPrivate: false
